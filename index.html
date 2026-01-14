@@ -1,0 +1,89 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2487.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="zh-CN"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;个人愿景校准仪&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body class="bg-gray-50 min-h-screen font-sans"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="max-w-2xl mx-auto py-12 px-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;header class="text-center mb-10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h1 class="text-3xl font-bold text-gray-800"&gt;个人愿景每日校准&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="text-gray-500 mt-2 italic"&gt;“智识精进，正义先行，改善世界”&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="bg-white rounded-xl shadow-lg p-6 mb-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="font-semibold text-lg mb-4 text-indigo-700"&gt;今日行动记录&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;textarea id="dailyAction" class="w-full h-32 p-3 border rounded-lg focus:ring-2 focus:ring-indigo-500 outline-none transition" placeholder="描述一下你今天做了什么，或者哪些瞬间让你印象深刻..."&gt;&lt;/textarea&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="bg-white p-4 rounded-lg shadow border-l-4 border-blue-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;label class="block font-medium"&gt;前沿工具 (Innovation)&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;input type="range" class="w-full mt-2" id="score-tech" min="0" max="10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="bg-white p-4 rounded-lg shadow border-l-4 border-red-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;label class="block font-medium"&gt;正义原则 (Justice)&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;input type="range" class="w-full mt-2" id="score-justice" min="0" max="10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="bg-white p-4 rounded-lg shadow border-l-4 border-green-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;label class="block font-medium"&gt;智性/灵性 (Growth)&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;input type="range" class="w-full mt-2" id="score-growth" min="0" max="10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="bg-white p-4 rounded-lg shadow border-l-4 border-purple-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;label class="block font-medium"&gt;全球贡献 (Impact)&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;input type="range" class="w-full mt-2" id="score-impact" min="0" max="10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button onclick="generateReflection()" class="w-full gradient-bg text-white font-bold py-3 rounded-lg shadow-lg hover:opacity-90 transition"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>生成校准报告</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="result" class="mt-8 hidden bg-indigo-50 p-6 rounded-xl border border-indigo-100"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="font-bold text-indigo-900 mb-2 text-xl"&gt;校准反馈：&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p id="feedbackText" class="text-gray-700 leading-relaxed"&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function generateReflection() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const action = document.getElementById('dailyAction').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const tech = document.getElementById('score-tech').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const justice = document.getElementById('score-justice').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const growth = document.getElementById('score-growth').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const impact = document.getElementById('score-impact').value;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const feedback = `</p>
+<p class="p1"><span class="Apple-converted-space">                </span>今天的校准完成！你在&lt;strong&gt;智性成长&lt;/strong&gt;上打了 ${growth}/10 分。</p>
+<p class="p1"><span class="Apple-converted-space">                </span>关于你的记录：“${action.substring(0, 30)}...”，</p>
+<p class="p1"><span class="Apple-converted-space">                </span>请思考：明天你是否可以尝试一个更&lt;strong&gt;前沿的工具&lt;/strong&gt;来优化这个过程？</p>
+<p class="p1"><span class="Apple-converted-space">                </span>同时，问问自己：这个行动是否在某种微小的层面，实践了你所追求的&lt;strong&gt;正义&lt;/strong&gt;？</p>
+<p class="p1"><span class="Apple-converted-space">            </span>`;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('feedbackText').innerHTML = feedback;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('result').classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
